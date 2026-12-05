@@ -1,0 +1,15 @@
+{
+  "repo": "kroshka-wordpress",
+  "source": "live",
+  "live_check": {
+    "url": "https://kroshka.site.je/",
+    "status": 200,
+    "title": "Крошка — до крошки",
+    "final_url": "https://kroshka.site.je/?i=1"
+  },
+  "desktop": "1440×960",
+  "mobile": "390×844",
+  "desktop_overflow": false,
+  "mobile_overflow": false,
+  "javascript_errors": []
+}
